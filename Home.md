@@ -11,3 +11,12 @@ REP2:
 -ako se 2 slike razlikuju ponovo se okrecu
 -obradjen bug kada se nakon prve 2 slike pritisne i na jos nekoliko
 -nema vizuelnih izmena
+
+REP3:
+-uklonjen bug kada se pritisne dva puta na slicicu
+-male izmene koda
+-dodata funkcionalnost da se slike pomesaju pre pocetka igre
+
+![3](https://github.com/milosmikovic/StrucniKursJavaScript/blob/master/rep3/wikiImages/3.png)
+![4](https://github.com/milosmikovic/StrucniKursJavaScript/blob/master/rep3/wikiImages/4.png)
+![5](https://github.com/milosmikovic/StrucniKursJavaScript/blob/master/rep3/wikiImages/5.png)
